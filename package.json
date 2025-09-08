@@ -1,0 +1,28 @@
+{
+  "name": "Nexter",
+  "version": "1.0.0",
+  "description": "luxury homes",
+  "main": "index.js",
+  "scripts": {
+    "watch:sass": "node-sass sass/main.scss css/style.css -w",
+    "auto-compile-sass": "sass --watch sass/main.scss css/style.css",
+    "compile-sass": "sass sass/main.scss css/style.css",
+    "compile:sass": "node-sass sass/main.scss css/style.comp.css",
+    "prefix:css": "postcss --use autoprefixer -b 'last 10 versions' css/style.comp.css -o css/style.prefix.css",
+    "compress:css": "node-sass css/style.prefix.css css/style.css --output-style compressed",
+    "build:css": "npm-run-all compile:sass prefix:css compress:css"
+  },
+  "author": "Mas'ud",
+  "license": "ISC",
+  "devDependencies": {
+    "autoprefixer": "^10.4.19",
+    "concat": "^1.0.3",
+    "node-sass": "^9.0.0",
+    "postcss": "^8.4.38",
+    "postcss-cli": "^11.0.0",
+    "sass": "^1.77.1"
+  },
+  "dependencies": {
+    "npm-run-all": "^4.1.5"
+  }
+}
